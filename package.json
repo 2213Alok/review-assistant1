@@ -1,1 +1,1 @@
-{"name":"review-assistant","version":"1.0.0","private":true,"scripts":{"start":"node server.js","test":"node tests/test.js && node tests/lib-test.js && node tests/page-test.js"},"dependencies":{"qrcodejs":"^1.0.0"}}
+{"name":"review-assistant","version":"1.0.0","private":true,"scripts":{"start":"node server.js","test":"node tests/test.js && node tests/lib-test.js && node tests/page-test.js"},"dependencies":{"@vercel/speed-insights":"^2.1.1","qrcodejs":"^1.0.0"}}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speed Insights Example - Review Assistant</title>
+  
+  <!-- Vercel Speed Insights -->
+  <script>
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+  <h1>Speed Insights Configuration Example</h1>
+  <p>This HTML file demonstrates the proper integration of Vercel Speed Insights.</p>
+  <p>The Speed Insights scripts have been added to the &lt;head&gt; section of this page.</p>
+  
+  <h2>Integration Details:</h2>
+  <ul>
+    <li>Speed Insights tracking is configured</li>
+    <li>No build changes required - works with vanilla HTML</li>
+    <li>Automatic performance metrics collection on Vercel deployments</li>
+  </ul>
+  
+  <h2>How to Use in Your HTML Files:</h2>
+  <p>Add these two script tags to the &lt;head&gt; section of your HTML files:</p>
+  <pre><code>&lt;!-- Vercel Speed Insights --&gt;
+&lt;script&gt;
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+&lt;/script&gt;
+&lt;script defer src="/_vercel/speed-insights/script.js"&gt;&lt;/script&gt;</code></pre>
+  
+  <p>When your project is deployed to Vercel, these scripts will automatically track page performance metrics.</p>
+</body>
+</html>
