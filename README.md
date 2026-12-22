@@ -30,4 +30,7 @@ Har rating ko same Google link (gating nahi). Koi incentive nahi. Keywords injec
 - Review suggestions Hindi/Hinglish ya English mein; AI/API unavailable hone par templates kaam karte hain. Language options `public/template.js` ke `LANGUAGES` list se manage hote hain.
 - Koi login, payment, subscription ya paid API required nahi.
 
+## Performance Monitoring
+Vercel Speed Insights is configured to track real-user Web Vitals metrics (LCP, FID, CLS, etc.) on all pages. See `SPEED_INSIGHTS_SETUP.md` for implementation details.
+
 ## Test: `npm test`
